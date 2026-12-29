@@ -10,7 +10,7 @@
   <a class="nav-cv" href="assets/Amirsadra_Abdollahi_CV.pdf">CV (PDF)</a>
 </nav>
 
-Hi there, I'm **Amirsadra Abdollahi** 👋
+Hi there, I'm **Sadra** 👋
 
 I am a **backend developer** and **researcher** in Montreal, pursuing an M.Sc. in Electrical and Computer Engineering at McGill University. In the Advanced Networking Research Lab, I work on [Samoza](https://github.com/anrl/samoza), a distributed operating system for location-based applications at the edge.
 
