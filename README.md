@@ -12,7 +12,9 @@
 
 Hi there, I'm **Amirsadra Abdollahi** 👋
 
-I am a **Backend Developer** and **researcher** based in Montreal, QC, Canada. I am pursuing an M.Sc. in Electrical and Computer Engineering at McGill University, where I work on [Samoza](https://github.com/anrl/samoza), a spatial operating system for AI systems at the edge, in the Advanced Networking Research Lab.
+I am a **backend developer** and **researcher** in Montreal, pursuing an M.Sc. in Electrical and Computer Engineering at McGill University. In the Advanced Networking Research Lab, I work on [Samoza](https://github.com/anrl/samoza), a distributed operating system for location-based applications at the edge.
+
+Before McGill, I spent four years at [Cafe Bazaar](https://cafebazaar.ir), building payment and high-throughput backend systems in **Python** and **Go**. More recently, I moved 11 production services to **Kubernetes** at [DDMAL](https://ddmal.ca/) and built [SESEMMI](https://sesemmi.linkedmusic.ca/), which won the 2026 NFDI4Culture HERMES Data Challenge.
 
 <div class="cta-bar">
   <a class="cta-btn cta-btn-primary" href="assets/Amirsadra_Abdollahi_CV.pdf">📄 Download CV (PDF)</a>
@@ -76,9 +78,12 @@ I am a **Backend Developer** and **researcher** based in Montreal, QC, Canada. I
 
 <p class="entry-meta">McGill University, Montreal, Canada · Sep 2026 – Present · Supervisor: <a href="https://cs.mcgill.ca/~maheswar/">Prof. Muthucumaru Maheswaran</a></p>
 
-* **[Samoza](https://github.com/anrl/samoza): a spatial operating system for AI systems at the edge**
-  * Built **mobility-handoff mechanisms** in Samoza's Go runtime and resource manager: topology pools shared per segment and reset in place, binding release that drains in-flight work and removes duplicate retries, signed capability tokens, and push signals (pool low, thrashing) to the resource manager.
-  * Built an **analytical model** of mobility handoffs (gaps in guidance at region boundaries, maximum supported speeds, thrashing, queueing at the binder).
+* **[Samoza](https://github.com/anrl/samoza): a distributed operating system for location-based applications at the edge**
+  * Extended Samoza's Go runtime and resource manager to support **moving edge servers** (e.g., drones), using a central controller that hands map cells between servers **make-before-break**, with a fixed fallback for uncovered areas.
+  * Designed **ownership enforcement and client redirection**, so a server that no longer owns a cell refuses new clients and points them to the new owner when it is known.
+  * Built **on-demand replicas** for crowded segments: when a WebAssembly instance reaches its client limit, new clients go to a pre-started copy from a pool, which is stopped when idle and replenished automatically.
+  * Added **multi-app support** and two-dimensional cells, plus owner-routed messaging between cells, and used them to build a live-map app with hazard and collision warnings.
+  * Built an **evaluation testbed** that runs the real Samoza processes with simulated cars and drones on real street maps, over network delays drawn from 5G and LTE measurements. In a downtown Montréal scenario with 5–20 simulated drones, it completed **over 250,000 cell handovers with no drain timeouts**.
 
 </div>
 
@@ -137,13 +142,15 @@ I am a **Backend Developer** and **researcher** based in Montreal, QC, Canada. I
 
 <h2 id="teaching">👨‍🏫 Teaching Assistant Experience</h2>
 
-* **Programming Languages**, [Prof. Izadi](https://sharif.edu/~izadi/) *(Fall 2023)*
-* **Software Engineering**, Prof. Rivadeh *(Fall 2023)*
-* **Systems Analysis and Design**, Prof. Aghamohammadi *(Fall 2023)*
-* **Machine Learning**, [Prof. Sharifi-Zarchi](https://scholar.google.com/citations?user=GbJMZLIAAAAJ&hl=en) *(Fall 2022)*
-* **Artificial Intelligence**, [Prof. Rohban](http://sharif.edu/~rohban/) *(Fall 2022, Spring 2022)*
-* **Probability and Statistics**, [Prof. Najafi](https://scholar.google.com/citations?user=N_zYPC0AAAAJ&hl=en) *(Spring 2021)*
-* **Advanced Programming**, [Prof. Fazli](http://sharif.edu/~fazli/) *(Fall 2020)*
+* **Systems and Programming 1 & 2**, [Prof. Maheswaran](https://cs.mcgill.ca/~maheswar/), McGill University *(Winter 2027)*
+* **Database Systems**, Dr. Elsaadawy, McGill University *(Winter 2027)*
+* **Programming Languages**, [Prof. Izadi](https://sharif.edu/~izadi/), Sharif University of Technology *(Fall 2023)*
+* **Software Engineering**, Prof. Rivadeh, Sharif University of Technology *(Fall 2023)*
+* **Systems Analysis and Design**, Prof. Aghamohammadi, Sharif University of Technology *(Fall 2023)*
+* **Machine Learning**, [Prof. Sharifi-Zarchi](https://scholar.google.com/citations?user=GbJMZLIAAAAJ&hl=en), Sharif University of Technology *(Fall 2022)*
+* **Artificial Intelligence**, [Prof. Rohban](http://sharif.edu/~rohban/), Sharif University of Technology *(Fall 2022, Spring 2022)*
+* **Probability and Statistics**, [Prof. Najafi](https://scholar.google.com/citations?user=N_zYPC0AAAAJ&hl=en), Sharif University of Technology *(Spring 2021)*
+* **Advanced Programming**, [Prof. Fazli](http://sharif.edu/~fazli/), Sharif University of Technology *(Fall 2020)*
 
 <h2 id="skills">🛠️ Technical Proficiencies</h2>
 
